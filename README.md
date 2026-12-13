@@ -76,3 +76,12 @@ No-gap layout:
 ## License
 
 This project is open-source and available under the [MIT License](LICENSE).
+
+## Maintainer
+
+Maintained by Iqram Ahmed — Senior Product Designer
+& SaaS Consultant.
+
+- [Professional Portfolio](https://iqramahmed.com/)
+- [LinkedIn](https://www.linkedin.com/in/iqramahmed/)
+- [Digital Resources](https://iqramahmed.gumroad.com/)
